@@ -6,6 +6,12 @@ This project predicts whether a person is at high or low risk of heart disease b
 
 ---
 
+## 🌐 Live Demo
+
+Try the deployed application here:
+
+https://heart-disease-ml-project-jewel.streamlit.app/
+
 ## 🚀 Live Features
 
 - Beautiful modern UI
